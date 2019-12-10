@@ -1,7 +1,7 @@
-# 1. Introduction
+# Introduction
 Transparent Security is a solution to identify the source devices of a DDoS attack and mitigate the attack on the customer premises or the access network. This solution leverages a P4 based programmable data plane to add in-band network telemetry (INT) for device identification and in-band mitigation at line rate without control plane intervention.
 
-# 2. Architecture
+# Architecture
 
 * Three customer premises, each containing two or more devices, are connected to an operator-supplied P4-capable gateway. 
 * The gateways, in turn, connect to the access network through a P4-enabled aggregate switch. 
@@ -11,7 +11,7 @@ Transparent Security is a solution to identify the source devices of a DDoS atta
 
 <img src="https://user-images.githubusercontent.com/39738797/70177174-1ff14600-1697-11ea-86be-36147b86cbc6.png" height="500" align=middle> 
 
-## 2.1 Control Plane Architecture
+## Control Plane Architecture
 
 * The analytics engine receives INT data from the core in-band as packets flow through the network. 
 * When malicious patterns are detected, the SDN controller is notified and updates the P4-enabled
